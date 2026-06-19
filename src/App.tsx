@@ -254,7 +254,7 @@ export default function App() {
         <div className="hero-visual">
           <div className="hero-image-frame">
             <img
-              src="/pontek_app_mockup.jpg"
+              src={`${import.meta.env.BASE_URL}pontek_app_mockup.jpg`}
               alt="Aplicativo PONTEK de Ponto Eletrônico"
               className="hero-image"
             />
